@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Gracias Maestro! | Yuli GM Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #030e21;
+            --accent: #00e5ff;
+            --text: #f1f1f1;
+            --surface: #0a192f;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 3rem;
+            background: var(--surface);
+            border: 1px solid rgba(0, 229, 255, 0.1);
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            animation: fadeIn 1s ease-out;
+        }
+
+        h1 {
+            font-family: 'Syncopate', sans-serif;
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            letter-spacing: 2px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            opacity: 0.8;
+            line-height: 1.8;
+        }
+
+        .download-box {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .btn-download {
+            display: inline-block;
+            padding: 1.2rem 3rem;
+            background: #ff1744; /* Rojo Intenso solicitado */
+            color: white;
+            text-decoration: none;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 23, 68, 0.3);
+        }
+
+        .btn-download:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 23, 68, 0.5);
+            filter: brightness(1.2);
+        }
+
+        .back-home {
+            margin-top: 3rem;
+            display: inline-block;
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            opacity: 0.6;
+            transition: 0.3s;
+        }
+
+        .back-home:hover { opacity: 1; text-decoration: underline; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>¡GRACIAS POR TU COMPRA, MAESTRO!</h1>
+        <p>Tu pedido ha sido procesado con éxito. Ahora ya eres parte de la élite con el poder de Yuli GM Pro. Haz clic abajo para iniciar tu descarga:</p>
+        
+        <div class="download-box">
+            <!-- Botón de Descarga 1 -->
+            <a href="https://mega.nz/file/hJQjCQRZ#EaLmMAv6e0lRBpofjEZcX-XJh_lUE7CA7T7oZz74mkw" target="_blank" class="btn-download">DESCARGAR MOTOR 1 (MEGA)</a>
+            
+            <!-- Botón de Descarga 2 -->
+            <a href="https://mega.nz/file/oZp0nCTZ#t4XK8ZY_Ri_tmwG44IAMxdkYwNn3JsM26eUUpcoKf94" target="_blank" class="btn-download">DESCARGAR MOTOR 2 (MEGA)</a>
+        </div>
+
+        <a href="index.html" class="back-home">Volver al Sitio Principal</a>
+    </div>
+</body>
+</html>
